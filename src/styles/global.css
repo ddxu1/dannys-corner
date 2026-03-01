@@ -1,0 +1,76 @@
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* CSS Variables */
+:root {
+  --color-bg: #0d0d1a;
+  --color-white: #16162a;
+  --color-text: #ddddf0;
+  --color-text-muted: #7878a8;
+
+  /* Brand gradient */
+  --gradient-brand: linear-gradient(135deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3, #54a0ff);
+
+  /* Category colors */
+  --cat-animals: #ff6b6b;
+  --cat-movies: #a29bfe;
+  --cat-famous: #fd79a8;
+  --cat-food: #fdcb6e;
+  --cat-sports: #55efc4;
+  --cat-places: #74b9ff;
+  --cat-actions: #ff7675;
+  --cat-tech: #6c5ce7;
+  --cat-music: #e84393;
+  --cat-tv: #00cec9;
+  --cat-superheroes: #e17055;
+  --cat-videogames: #0984e3;
+  --cat-nature: #00b894;
+  --cat-vehicles: #b2bec3;
+
+  /* Gameplay */
+  --color-correct: #00b894;
+  --color-pass: #e17055;
+  --color-timer-green: #00b894;
+  --color-timer-yellow: #fdcb6e;
+  --color-timer-red: #e17055;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.45);
+  --shadow-btn: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+button:active {
+  transform: scale(0.97);
+}

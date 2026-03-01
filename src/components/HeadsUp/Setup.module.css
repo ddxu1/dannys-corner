@@ -1,0 +1,146 @@
+.setup {
+  width: 100%;
+  max-width: 640px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.backBtn {
+  background: none;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 6px 0;
+  transition: color 0.15s;
+}
+
+.backBtn:hover {
+  color: var(--color-text);
+}
+
+.heading {
+  font-size: 1.8rem;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sectionLabel {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.catGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.catCard {
+  position: relative;
+  background: var(--cat-color);
+  color: white;
+  border-radius: var(--radius-lg);
+  padding: 18px 12px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  opacity: 0.45;
+  transition: opacity 0.15s, transform 0.15s, box-shadow 0.15s;
+  box-shadow: none;
+}
+
+.catCard:hover {
+  opacity: 0.7;
+  transform: translateY(-2px);
+}
+
+.catSelected {
+  opacity: 1 !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.catEmoji {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.catLabel {
+  font-size: 0.88rem;
+}
+
+.checkmark {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-size: 0.85rem;
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+}
+
+.timerChips {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.timerChip {
+  background: var(--color-white);
+  color: var(--color-text);
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 10px 22px;
+  border-radius: 100px;
+  box-shadow: var(--shadow-card);
+  transition: background 0.15s, color 0.15s, transform 0.15s;
+  border: 2px solid transparent;
+}
+
+.timerChip:hover {
+  transform: translateY(-1px);
+}
+
+.timerSelected {
+  background: var(--color-text);
+  color: var(--color-white);
+}
+
+.startBtn {
+  background: linear-gradient(135deg, #ff6b6b, #feca57);
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 900;
+  padding: 18px;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4);
+  transition: transform 0.15s, box-shadow 0.15s;
+  letter-spacing: 0.3px;
+}
+
+.startBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(255, 107, 107, 0.5);
+}

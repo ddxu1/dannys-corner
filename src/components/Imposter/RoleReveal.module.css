@@ -1,0 +1,195 @@
+/* ── Shared full-screen base ─────────────────────── */
+.covered,
+.waiting,
+.roleScreen {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 32px 24px;
+  z-index: 20;
+  text-align: center;
+}
+
+/* ── Cover screen ─────────────────────────────────── */
+.covered {
+  background: #0d0d1a;
+}
+
+.coveredIcon { font-size: 3.5rem; }
+
+.coveredTitle {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.5);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.coveredPlayer {
+  font-size: 3rem;
+  font-weight: 900;
+  color: white;
+  letter-spacing: -1px;
+}
+
+.readyBtn {
+  margin-top: 16px;
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 800;
+  padding: 16px 36px;
+  border-radius: 100px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  touch-action: manipulation;
+  transition: background 0.15s;
+}
+.readyBtn:active { background: rgba(255, 255, 255, 0.22); }
+
+/* ── Waiting screen ───────────────────────────────── */
+.waiting {
+  background: #1a1a2e;
+  gap: 24px;
+}
+
+.playerChip {
+  background: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 8px 20px;
+  border-radius: 100px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.waitingText {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.65);
+  font-weight: 500;
+  max-width: 300px;
+  line-height: 1.5;
+}
+
+/* Progress dots */
+.progress {
+  display: flex;
+  gap: 8px;
+}
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+}
+.dotDone { background: #a29bfe; }
+.dotActive {
+  background: white;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+.revealBtn {
+  background: white;
+  color: #1a1a2e;
+  font-size: 1.15rem;
+  font-weight: 900;
+  padding: 18px 40px;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  touch-action: manipulation;
+  transition: transform 0.12s;
+}
+.revealBtn:active { transform: scale(0.97); }
+
+/* ── Role reveal screen ───────────────────────────── */
+.imposterBg { background: linear-gradient(145deg, #2d1b1b, #8b0000); }
+.crewmateBg { background: linear-gradient(145deg, #0d2618, #006b3f); }
+
+.roleCard {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-xl);
+  padding: 36px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 360px;
+  backdrop-filter: blur(10px);
+  animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.4);
+}
+
+@keyframes popIn {
+  0%  { opacity: 0; transform: scale(0.85); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.roleIcon { font-size: 3.2rem; line-height: 1; }
+
+.roleTitle {
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: white;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.roleDivider {
+  width: 40px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 2px;
+  margin: 4px 0;
+}
+
+.hintLabel {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.hintValue {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.roleWord {
+  font-size: 2.6rem;
+  font-weight: 900;
+  color: white;
+  letter-spacing: -1px;
+  text-align: center;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.roleNote {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+  text-align: center;
+  line-height: 1.4;
+  max-width: 260px;
+}
+
+.gotItBtn {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 1rem;
+  font-weight: 800;
+  padding: 16px 28px;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  max-width: 360px;
+  width: 100%;
+  touch-action: manipulation;
+  transition: background 0.15s;
+}
+.gotItBtn:active { background: rgba(255, 255, 255, 0.25); }
